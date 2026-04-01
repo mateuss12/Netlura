@@ -1,0 +1,137 @@
+body {
+    background-color: #141414;
+    color: #fff;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    font-family: 'Geist', sans-serif;
+}
+
+.conteudo-principal {
+    text-align: center;
+    width: 100%;
+    max-width: 1400px;
+    padding: 40px;
+}
+
+h1 {
+    font-size: 42px;
+    font-weight: 400;
+    margin-bottom: 50px;
+    letter-spacing: 1px;
+}
+
+.lista-perfis {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 40px;
+    margin-bottom: 60px;
+    list-style: none;
+    padding: 0;
+}
+
+.item-perfil {
+    width: 180px;
+    overflow: visible;
+}
+
+.perfil {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-decoration: none;
+    color: inherit;
+    background: transparent;
+    transition: transform 0.3s ease;
+}
+
+.perfil:hover {
+    transform: translateY(-12px) scale(1.08);
+}
+
+.perfil:focus,
+.perfil:active {
+    outline: none;
+    background: transparent;
+}
+
+.avatar-container {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.icone-avatar {
+    width: 100%;
+    aspect-ratio: 1/1;
+    overflow: hidden;
+    border-radius: 10px;
+    transition: box-shadow 0.3s ease;
+}
+
+.perfil:hover .icone-avatar {
+    box-shadow:
+        0 15px 30px rgba(0, 0, 0, 0.6),
+        0 20px 40px rgba(120, 0, 0, 0.7);
+}
+
+.icone-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    outline: 3px solid transparent;
+    transition: outline-color 0.3s, transform 0.3s;
+}
+
+.nome-perfil {
+    display: inline;
+    font-size: 18px;
+    margin-top: 12px;
+    color: #808080;
+    font-weight: 500;
+    background: transparent !important;
+    padding: 0;
+    transition: color 0.3s;
+}
+
+figcaption {
+    background: transparent !important;
+    box-shadow: none !important;
+}
+
+.perfil:hover img {
+    outline-color: #fff;
+    transform: scale(1.1);
+}
+
+.perfil:hover .nome-perfil {
+    color: #fff;
+}
+
+.gerenciar {
+    margin-top: 30px;
+}
+
+.botao-gerenciar {
+    background: transparent;
+    border: 1px solid grey;
+    color: grey;
+    padding: 14px 40px;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    cursor: pointer;
+    font-weight: 300;
+    transition: all 0.3s;
+}
+
+.botao-gerenciar:hover {
+    border-color: #e5e5e5;
+    color: #e5e5e5;
+}
